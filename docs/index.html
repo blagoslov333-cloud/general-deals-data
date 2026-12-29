@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>General Deals — Data Feed</title>
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, -apple-system, sans-serif; }
+    body { max-width: 680px; margin: 0 auto; padding: 24px 16px; line-height: 1.5; }
+    code { font-size: 0.9em; }
+    ul { padding-left: 1.2rem; }
+  </style>
+</head>
+<body>
+  <h1>General Deals — Публичен каталог с оферти (Варна)</h1>
+  <p>Статичен, SHA-256 проверен HTTPS източник за Android приложението <strong>General Deals</strong> (<code>bg.blagoslov333.offers</code>).</p>
+  <p id="status">Зареждане на метаданни...</p>
+  <ul>
+    <li><a href="./manifest.json">manifest.json</a></li>
+    <li><a href="./varna_mobile.sqlite.gz">varna_mobile.sqlite.gz</a></li>
+    <li><a href="./varna_bundle.json.gz">varna_bundle.json.gz</a></li>
+    <li><a href="./privacy.html">Политика за поверителност / Privacy Policy</a></li>
+  </ul>
+  <p style="opacity:0.75;font-size:0.85rem;">Източници: КЗП „Колко струва?“ (kolkostruva.bg), OpenStreetMap © contributors (ODbL), fuelo.net и официални брошури на търговските вериги.</p>
+  <script>
+    fetch("./manifest.json").then(r => r.json()).then(m => {
+      document.getElementById("status").textContent =
+        `Версия: ${m.bundle_version} · Обновено: ${m.generated_at} · ` +
+        `${m.counts.offers_canonical} оферти · ${m.counts.shops} вериги · ${m.counts.stores} обекта`;
+    }).catch(() => {
+      document.getElementById("status").textContent = "Няма връзка с manifest.json.";
+    });
+  </script>
+</body>
+</html>

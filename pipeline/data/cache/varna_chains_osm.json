@@ -1,0 +1,2157 @@
+[
+  {
+    "type": "node",
+    "id": 494250539,
+    "lat": 43.2310615,
+    "lon": 27.8630273,
+    "tags": {
+      "bus": "yes",
+      "name": "Метро",
+      "public_transport": "stop_position"
+    }
+  },
+  {
+    "type": "node",
+    "id": 522810441,
+    "lat": 43.2327638,
+    "lon": 27.8612404,
+    "tags": {
+      "amenity": "cafe",
+      "name": "Café Metro",
+      "name:en": "Café",
+      "opening_hours": "PH,Mo-Su 08:00-20:00"
+    }
+  },
+  {
+    "type": "node",
+    "id": 696847332,
+    "lat": 43.2049475,
+    "lon": 27.919056,
+    "tags": {
+      "addr:city": "Варна",
+      "addr:housenumber": "2",
+      "addr:postcode": "9000",
+      "addr:street": "Баба Рада",
+      "brand": "Lilly",
+      "brand:wikidata": "Q111764460",
+      "check_date": "2026-12-20",
+      "check_date:opening_hours": "2024-12-14",
+      "internet_access": "no",
+      "name": "Lilly",
+      "name:bg": "Лили",
+      "opening_hours": "08:00-20:00",
+      "operator": "Лили Дрогериен ЕООД",
+      "payment:cash": "yes",
+      "payment:mastercard": "yes",
+      "payment:visa": "yes",
+      "phone": "+359 5 291 5683",
+      "shop": "chemist",
+      "website": "https://www.lillydrogerie.bg/",
+      "wheelchair": "limited"
+    }
+  },
+  {
+    "type": "node",
+    "id": 703144184,
+    "lat": 43.2144738,
+    "lon": 27.9078291,
+    "tags": {
+      "branch": "Тракия",
+      "brand": "Бурлекс",
+      "brand:wikidata": "Q124736705",
+      "name": "Бурлекс",
+      "shop": "supermarket",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 798529496,
+    "lat": 43.2096092,
+    "lon": 27.902585,
+    "tags": {
+      "addr:city": "Варна",
+      "addr:postcode": "9000",
+      "brand": "Billa",
+      "brand:wikidata": "Q537781",
+      "name": "Billa",
+      "opening_hours": "Mo-Su 07:30-22:00",
+      "phone": "+359 52 668 440",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1270802060,
+    "lat": 43.2094928,
+    "lon": 27.909059,
+    "tags": {
+      "addr:city": "Варна",
+      "addr:postcode": "9000",
+      "brand": "Billa",
+      "brand:wikidata": "Q537781",
+      "name": "Billa",
+      "name:en": "Billa",
+      "old_name": "Образцов дом",
+      "opening_hours": "Mo-Su 07:30-22:00",
+      "phone": "+359 52 664 310",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1270802761,
+    "lat": 43.2310568,
+    "lon": 27.8630707,
+    "tags": {
+      "bench": "yes",
+      "highway": "bus_stop",
+      "name": "Метро",
+      "public_transport": "platform",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1270803193,
+    "lat": 43.2288923,
+    "lon": 27.8610884,
+    "tags": {
+      "bench": "no",
+      "bin": "no",
+      "bus": "yes",
+      "covered": "no",
+      "highway": "bus_stop",
+      "name": "Метро",
+      "passenger_information_display": "no",
+      "public_transport": "platform",
+      "shelter": "no",
+      "tactile_paving": "no",
+      "wheelchair": "no"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1270803446,
+    "lat": 43.2183143,
+    "lon": 27.9258003,
+    "tags": {
+      "brand": "Бурлекс",
+      "brand:wikidata": "Q124736705",
+      "check_date:opening_hours": "2025-10-16",
+      "name": "Бурлекс",
+      "opening_hours": "Mo-Su 07:00-22:00",
+      "shop": "supermarket",
+      "wheelchair": "no"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1337201840,
+    "lat": 43.2204874,
+    "lon": 27.9361406,
+    "tags": {
+      "addr:city": "Варна",
+      "addr:postcode": "9010",
+      "brand": "Billa",
+      "brand:wikidata": "Q537781",
+      "name": "Billa",
+      "opening_hours": "Mo-Su 07:30-22:00",
+      "phone": "+359 52 386 510",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1749609548,
+    "lat": 43.1747921,
+    "lon": 27.887308,
+    "tags": {
+      "bench": "yes",
+      "highway": "bus_stop",
+      "name": "Зора",
+      "public_transport": "platform"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2272290244,
+    "lat": 43.2145169,
+    "lon": 27.9253412,
+    "tags": {
+      "brand": "Булмаг",
+      "brand:en": "BulMag",
+      "brand:wikidata": "Q66133376",
+      "contact:email": "office@bulmag.org",
+      "contact:facebook": "https://www.facebook.com/bulmag18",
+      "contact:phone": "+359 54 850 850",
+      "contact:website": "https://bulmag.org/",
+      "name": "BulMag",
+      "name:en": "BulMag",
+      "opening_hours": "Mo-Sa 08:00-21:30; Su 08:00-21:00",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2571920570,
+    "lat": 43.1633673,
+    "lon": 27.9379626,
+    "tags": {
+      "brand": "Бурлекс",
+      "brand:wikidata": "Q124736705",
+      "name": "Бурлекс",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2642694118,
+    "lat": 43.2012414,
+    "lon": 27.916598,
+    "tags": {
+      "brand": "Бурлекс",
+      "brand:wikidata": "Q124736705",
+      "name": "Бурлекс",
+      "opening_hours": "Mo-Su 07:00-22:00",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3502610339,
+    "lat": 43.223392,
+    "lon": 27.9252389,
+    "tags": {
+      "addr:city": "Варна",
+      "addr:housenumber": "46",
+      "addr:postcode": "9010",
+      "addr:street": "Дубровник",
+      "brand": "Billa",
+      "brand:wikidata": "Q537781",
+      "check_date": "2025-07-29",
+      "check_date:opening_hours": "2025-07-29",
+      "internet_access": "no",
+      "name": "Billa",
+      "opening_hours": "Mo-Su 07:30-22:00",
+      "payment:coins": "yes",
+      "payment:mastercard": "yes",
+      "payment:notes": "yes",
+      "payment:visa": "yes",
+      "phone": "+359 52 705 010",
+      "shop": "supermarket",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3793853474,
+    "lat": 43.2251275,
+    "lon": 27.9239945,
+    "tags": {
+      "brand": "Бурлекс",
+      "brand:wikidata": "Q124736705",
+      "name": "Бурлекс",
+      "opening_hours": "Mo-Su,PH 07:00-22:00",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3877079792,
+    "lat": 43.1848541,
+    "lon": 27.8891563,
+    "tags": {
+      "addr:city": "Варна",
+      "addr:postcode": "9003",
+      "brand": "Billa",
+      "brand:wikidata": "Q537781",
+      "name": "Billa",
+      "opening_hours": "Mo-Su 07:30-22:00",
+      "phone": "+359 52 703 940",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3959262038,
+    "lat": 43.2356202,
+    "lon": 27.8773627,
+    "tags": {
+      "brand": "Billa",
+      "brand:wikidata": "Q537781",
+      "name": "Billa",
+      "opening_hours": "Mo-Su 07:30-22:00",
+      "phone": "+359 52 707 750",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4931291023,
+    "lat": 43.2117143,
+    "lon": 27.9061654,
+    "tags": {
+      "addr:city": "Варна",
+      "addr:housenumber": "61",
+      "addr:postcode": "9000",
+      "addr:street": "бул. Владислав Варненчик",
+      "brand": "dm",
+      "brand:wikidata": "Q266572",
+      "name": "dm",
+      "name:it": "Dm",
+      "opening_hours": "Mo-Su 09:00-20:00",
+      "phone": "+359 52 910 812",
+      "shop": "chemist",
+      "website": "https://www.dm-drogeriemarkt.bg/store/g00b/varna/bul-vladislav-varnenchik-61"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4931312421,
+    "lat": 43.2070131,
+    "lon": 27.9179966,
+    "tags": {
+      "addr:city": "Варна",
+      "addr:housenumber": "24",
+      "addr:postcode": "9000",
+      "addr:street": "бул. Сливница",
+      "brand": "dm",
+      "brand:wikidata": "Q266572",
+      "check_date": "2026-06-08",
+      "name": "dm",
+      "opening_hours": "Mo-Su 09:00-20:00",
+      "phone": "+359 52 912 486",
+      "shop": "chemist",
+      "website": "https://www.dm-drogeriemarkt.bg/store/g022/varna/bul-slivnitsa-24"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5228193724,
+    "lat": 43.2157424,
+    "lon": 27.9458941,
+    "tags": {
+      "brand": "Бурлекс",
+      "brand:wikidata": "Q124736705",
+      "name": "Бурлекс",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5427850416,
+    "lat": 43.2241591,
+    "lon": 27.9305011,
+    "tags": {
+      "addr:city": "Варна",
+      "addr:housenumber": "1",
+      "addr:postcode": "9000",
+      "addr:street": "Студентска",
+      "air_conditioning": "yes",
+      "brand": "dm",
+      "brand:wikidata": "Q266572",
+      "check_date": "2026-06-10",
+      "name": "dm",
+      "opening_hours": "Mo-Su 09:00-20:00",
+      "phone": "+359 52 813 666",
+      "shop": "chemist",
+      "website": "https://www.dm-drogeriemarkt.bg/store/g033/varna/ul-studentska-1"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5526773259,
+    "lat": 43.2235469,
+    "lon": 27.918836,
+    "tags": {
+      "addr:city": "Варна",
+      "addr:housenumber": "4",
+      "addr:postcode": "9010",
+      "addr:street": "Железни врата",
+      "air_conditioning": "yes",
+      "brand": "Бурлекс",
+      "brand:wikidata": "Q124736705",
+      "name": "Бурлекс",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5557190796,
+    "lat": 43.2235143,
+    "lon": 27.873224,
+    "tags": {
+      "brand": "Зора",
+      "brand:bg": "Зора",
+      "brand:en": "Zora",
+      "brand:wikidata": "Q111648360",
+      "check_date": "2025-07-01",
+      "name": "Зора",
+      "name:bg": "Зора",
+      "name:en": "Zora",
+      "opening_hours": "Mo-Sa 09:30-20:00; Su 10:00-19:00",
+      "shop": "electronics"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5557190797,
+    "lat": 43.2232978,
+    "lon": 27.8731698,
+    "tags": {
+      "brand": "JYSK",
+      "brand:wikidata": "Q138913",
+      "check_date": "2025-07-01",
+      "name": "JYSK",
+      "opening_hours": "Mo-Sa 10:00-20:00; Su 10:00-19:00",
+      "phone": "+359 2 474 4546",
+      "shop": "furniture",
+      "website": "https://jysk.bg/magazini?storeId=B208"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5831909286,
+    "lat": 43.2105858,
+    "lon": 27.9298311,
+    "tags": {
+      "addr:city": "Варна",
+      "addr:postcode": "9002",
+      "brand": "Billa",
+      "brand:wikidata": "Q537781",
+      "name": "Billa",
+      "name:en": "Billa",
+      "opening_hours": "Mo-Su 07:30-22:00",
+      "phone": "+359 52 705 220",
+      "shop": "supermarket",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6142314348,
+    "lat": 43.2101325,
+    "lon": 27.9239655,
+    "tags": {
+      "addr:city": "Варна",
+      "addr:housenumber": "69",
+      "addr:postcode": "9000",
+      "addr:street": "Васил Друмев",
+      "brand": "Бурлекс",
+      "brand:wikidata": "Q124736705",
+      "check_date:opening_hours": "2023-10-03",
+      "name": "Бурлекс",
+      "opening_hours": "Mo-Su 07:00-22:00",
+      "payment:cash": "yes",
+      "payment:visa": "yes",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6414107086,
+    "lat": 43.2170036,
+    "lon": 27.8974739,
+    "tags": {
+      "brand": "Булмаг",
+      "brand:en": "BulMag",
+      "brand:wikidata": "Q66133376",
+      "contact:email": "office@bulmag.org",
+      "contact:facebook": "https://www.facebook.com/bulmag17",
+      "contact:phone": "+359 54 850 850",
+      "contact:website": "https://bulmag.org/",
+      "level": "-1",
+      "name": "BulMag",
+      "name:en": "BulMag",
+      "opening_hours": "Mo-Su 09:30-21:00",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6438347199,
+    "lat": 43.2289112,
+    "lon": 27.8897413,
+    "tags": {
+      "designation": "pc, laptop, tablet",
+      "name": "dmag.bg",
+      "shop": "hifi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6640296133,
+    "lat": 43.2466505,
+    "lon": 27.8467945,
+    "tags": {
+      "addr:city": "Варна",
+      "addr:postcode": "9023",
+      "brand": "dm",
+      "brand:wikidata": "Q266572",
+      "name": "dm",
+      "opening_hours": "Mo-Su 09:00-20:00",
+      "phone": "+359 52 816 199",
+      "shop": "chemist",
+      "website": "https://www.dm-drogeriemarkt.bg/store/g034/varna/konstantin-i-fruzhin-481"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6711028314,
+    "lat": 43.1747835,
+    "lon": 27.8873933,
+    "tags": {
+      "bus": "yes",
+      "name": "Зора",
+      "public_transport": "stop_position"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6718700583,
+    "lat": 43.2288678,
+    "lon": 27.8611658,
+    "tags": {
+      "bus": "yes",
+      "name": "Метро",
+      "public_transport": "stop_position"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7389875289,
+    "lat": 43.2245038,
+    "lon": 27.9257134,
+    "tags": {
+      "addr:city": "Варна",
+      "addr:housenumber": "8",
+      "addr:street": "Студентска",
+      "brand": "Аванти",
+      "brand:wikidata": "Q111364476",
+      "check_date": "2026-05-20",
+      "name": "Аванти",
+      "name:en": "Avanti",
+      "shop": "alcohol"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7482916452,
+    "lat": 43.2143315,
+    "lon": 27.9259069,
+    "tags": {
+      "addr:city": "Варна",
+      "addr:postcode": "9010",
+      "brand": "dm",
+      "brand:wikidata": "Q266572",
+      "internet_access": "wlan",
+      "internet_access:fee": "no",
+      "internet_access:ssid": "dm Free WiFi Buglaria",
+      "name": "dm",
+      "opening_hours": "Mo-Su 09:00-20:00",
+      "phone": "+359 88 246 6490",
+      "shop": "chemist",
+      "website": "https://www.dm-drogeriemarkt.bg/store/g03i/varna/bul-osmi-primorski-polk-115"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7771008096,
+    "lat": 43.224706,
+    "lon": 27.9307208,
+    "tags": {
+      "addr:city": "Варна",
+      "addr:postcode": "9000",
+      "brand": "Lidl",
+      "brand:wikidata": "Q108169047",
+      "check_date": "2025-09-04",
+      "name": "Lidl",
+      "name:bg": "Лидл",
+      "opening_hours": "Mo-Sa 07:30-22:00; Su 08:30-22:00",
+      "ref": "169",
+      "shop": "supermarket",
+      "website": "https://lidl.bg",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7871560421,
+    "lat": 43.2153285,
+    "lon": 27.9412457,
+    "tags": {
+      "brand": "dm",
+      "brand:wikidata": "Q266572",
+      "name": "dm",
+      "opening_hours": "Mo-Su 09:00-20:00",
+      "phone": "+359 88 246 6489",
+      "shop": "chemist",
+      "website": "https://www.dm-drogeriemarkt.bg/store/g03h/varna/zhk-chaika-bl-202-bl-202"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8112698217,
+    "lat": 43.2156624,
+    "lon": 27.9021935,
+    "tags": {
+      "addr:city": "Варна",
+      "addr:postcode": "9000",
+      "brand": "Billa",
+      "brand:wikidata": "Q537781",
+      "name": "Billa",
+      "opening_hours": "Mo-Su 07:30-22:00",
+      "shop": "supermarket",
+      "survey:date": "2020-11-08",
+      "website": "https://billa.bg/",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8632643077,
+    "lat": 43.2118847,
+    "lon": 27.9069548,
+    "tags": {
+      "brand": "Бурлекс",
+      "brand:wikidata": "Q124736705",
+      "name": "Бурлекс",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8818234148,
+    "lat": 43.2095726,
+    "lon": 27.9111239,
+    "tags": {
+      "name": "Зора",
+      "shop": "bakery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8818234193,
+    "lat": 43.2084027,
+    "lon": 27.9096701,
+    "tags": {
+      "addr:city": "Варна",
+      "addr:housenumber": "186",
+      "addr:postcode": "9000",
+      "addr:street": "бул. Владислав Варненчик",
+      "brand": "Lilly",
+      "brand:wikidata": "Q111764460",
+      "name": "Lilly",
+      "name:bg": "Лили",
+      "note": "Партер, магазинн 31",
+      "opening_hours": "10:00 - 20:00",
+      "payment:cash": "yes",
+      "payment:mastercard": "yes",
+      "payment:visa": "yes",
+      "phone": "+359 52 999 625",
+      "shop": "chemist",
+      "website": "https://www.lillydrogerie.bg/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8844290026,
+    "lat": 43.2039218,
+    "lon": 27.9130512,
+    "tags": {
+      "addr:floor": "G",
+      "addr:housenumber": "4",
+      "addr:postcode": "9000",
+      "addr:street": "Фредерик Шопен",
+      "brand": "Lilly",
+      "brand:wikidata": "Q111764460",
+      "check_date": "2024-08-30",
+      "internet_access": "no",
+      "name": "Lilly",
+      "name:bg": "Лили",
+      "opening_hours": "08:00 -20:00",
+      "payment:cash": "yes",
+      "payment:mastercard": "yes",
+      "payment:visa": "yes",
+      "phone": "+359 52 915 684",
+      "shop": "chemist",
+      "website": "https://www.lillydrogerie.bg/",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9536133570,
+    "lat": 43.2332165,
+    "lon": 27.8671574,
+    "tags": {
+      "addr:city": "Варна",
+      "addr:housenumber": "263",
+      "addr:street": "бул. Цар Освободител",
+      "brand": "Зора",
+      "brand:bg": "Зора",
+      "brand:en": "Zora",
+      "brand:wikidata": "Q111648360",
+      "name": "Зора",
+      "name:bg": "Зора",
+      "name:en": "Zora",
+      "shop": "electronics"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9604574849,
+    "lat": 43.1801052,
+    "lon": 27.8975989,
+    "tags": {
+      "addr:city": "Варна",
+      "addr:housenumber": "45",
+      "addr:postcode": "9003",
+      "addr:street": "Св. Св. Кирил и Методий",
+      "brand": "Billa",
+      "brand:wikidata": "Q537781",
+      "name": "Billa",
+      "opening_hours": "Mo-Su 07:30-22:00",
+      "payment:cash": "yes",
+      "payment:mastercard": "yes",
+      "payment:visa": "yes",
+      "phone": "+359 52 385 510",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9604574850,
+    "lat": 43.1802812,
+    "lon": 27.8977571,
+    "tags": {
+      "addr:city": "Варна",
+      "addr:housenumber": "45",
+      "addr:postcode": "9003",
+      "addr:street": "Св. Св. Кирил и Методий",
+      "branch": "в. Аспарухово",
+      "brand": "Lilly",
+      "brand:wikidata": "Q111764460",
+      "name": "Lilly",
+      "name:bg": "Лили",
+      "opening_hours": "Mo-Fr 08:00-20:00; Sa 09:00-20:00; Su10:00-18:00",
+      "payment:cash": "yes",
+      "payment:mastercard": "yes",
+      "payment:visa": "yes",
+      "phone": "+359 52 999 626",
+      "shop": "chemist",
+      "website": "https://lillydrogerie.bg/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9652930132,
+    "lat": 43.2181583,
+    "lon": 27.9057223,
+    "tags": {
+      "brand": "Бурлекс",
+      "brand:wikidata": "Q124736705",
+      "name": "Бурлекс",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9664941828,
+    "lat": 43.2181895,
+    "lon": 27.9370426,
+    "tags": {
+      "brand": "Бурлекс",
+      "brand:wikidata": "Q124736705",
+      "name": "Бурлекс",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9956608100,
+    "lat": 43.2272586,
+    "lon": 27.8742017,
+    "tags": {
+      "addr:housenumber": "185",
+      "addr:street": "бул. Сливница",
+      "brand": "IKEA",
+      "brand:wikidata": "Q54078",
+      "fixme": "phone",
+      "name": "IKEA",
+      "name:en": "Ikea",
+      "opening_hours": "Mo-Su 10:00-21:00",
+      "phone": "+359 800 45800",
+      "shop": "furniture",
+      "website": "https://ikea.bg"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10119947711,
+    "lat": 43.2100179,
+    "lon": 27.9018527,
+    "tags": {
+      "addr:city": "Варна",
+      "addr:housenumber": "2",
+      "addr:postcode": "9000",
+      "addr:street": "Цар Иван Страцимир",
+      "brand": "Pepco",
+      "brand:wikidata": "Q11815580",
+      "clothes": "women;men;children;babies",
+      "name": "Pepco",
+      "opening_hours": "Mo-Su 10:00-20:00",
+      "shop": "clothes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10127163413,
+    "lat": 43.2068239,
+    "lon": 27.8958332,
+    "tags": {
+      "brand": "Бурлекс",
+      "brand:wikidata": "Q124736705",
+      "name": "Бурлекс",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10687818854,
+    "lat": 43.2095537,
+    "lon": 27.9025364,
+    "tags": {
+      "addr:city": "Варна",
+      "addr:housenumber": "2, ТЦ Маркет ВарнА",
+      "addr:postcode": "9000",
+      "addr:street": "Цар Иван Страцимир",
+      "brand": "Lilly",
+      "brand:wikidata": "Q111764460",
+      "name": "Lilly",
+      "name:bg": "Лили",
+      "opening_hours": "Mo-Fr 08:00-20:00; Sa 09:00-20:00; Su 10:00-18:00",
+      "payment:cash": "yes",
+      "payment:mastercard": "yes",
+      "payment:visa": "yes",
+      "phone": "+359 52 999 790",
+      "shop": "chemist",
+      "website": "https://lillydrogerie.bg/store/obekt68"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10687838616,
+    "lat": 43.2200799,
+    "lon": 27.8895247,
+    "tags": {
+      "addr:city": "Варна",
+      "addr:housenumber": "186",
+      "addr:postcode": "9000",
+      "addr:street": "бул. Владислав Варненчик",
+      "branch": "Mall Varna",
+      "brand": "Lilly",
+      "brand:wikidata": "Q111764460",
+      "name": "Lilly",
+      "name:bg": "Лили",
+      "opening_hours": "10:00 - 20:00",
+      "payment:cash": "yes",
+      "payment:mastercard": "yes",
+      "payment:visa": "yes",
+      "phone": "+359 52 999 625",
+      "shop": "chemist",
+      "website": "https://www.lillydrogerie.bg/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11082739210,
+    "lat": 43.2169741,
+    "lon": 27.9164355,
+    "tags": {
+      "addr:housenumber": "42",
+      "addr:postcode": "9002",
+      "addr:street": "Селиолу",
+      "brand": "Бурлекс",
+      "brand:wikidata": "Q124736705",
+      "contact:facebook": "supermarket.burleks",
+      "contact:instagram": "supermarketburlex",
+      "email": "info@burlex.bg",
+      "name": "Бурлекс",
+      "name:en": "Burlex",
+      "opening_hours": "Mo-Su 07:00-22:00",
+      "phone": "+359 700 881 087",
+      "shop": "supermarket",
+      "website": "https://burlex.bg/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11324771656,
+    "lat": 43.2121828,
+    "lon": 27.9235011,
+    "tags": {
+      "brand": "Lilly",
+      "brand:wikidata": "Q111764460",
+      "name": "Lilly",
+      "name:bg": "Лили",
+      "opening_hours": "Mo-Fr 08:00-20:00; Sa 09:00-20:00; Su 10:00-18:00",
+      "phone": "+359 52 999 624",
+      "shop": "chemist",
+      "website": "https://lillydrogerie.bg/store/obekt64"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11832249331,
+    "lat": 43.2041149,
+    "lon": 27.9179356,
+    "tags": {
+      "name": "Lordmaul",
+      "shop": "clothes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12100581540,
+    "lat": 43.2222616,
+    "lon": 27.9208623,
+    "tags": {
+      "brand": "Бурлекс",
+      "brand:wikidata": "Q124736705",
+      "name": "Бурлекс",
+      "opening_hours": "07:00-22:00",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12105631684,
+    "lat": 43.2325546,
+    "lon": 27.8825332,
+    "tags": {
+      "brand": "Бурлекс",
+      "brand:wikidata": "Q124736705",
+      "name": "Бурлекс",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12105655105,
+    "lat": 43.2579841,
+    "lon": 27.8174623,
+    "tags": {
+      "brand": "Бурлекс",
+      "brand:wikidata": "Q124736705",
+      "name": "Бурлекс",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12145661050,
+    "lat": 43.2208405,
+    "lon": 27.898684,
+    "tags": {
+      "access": "yes",
+      "amenity": "charging_station",
+      "authentication:app": "yes",
+      "branch": "Varna Billa",
+      "brand": "Fines Charging",
+      "brand:wikidata": "Q128904354",
+      "capacity": "8",
+      "check_date": "2024-08-30",
+      "covered": "yes",
+      "description": "8x 480kW DC CCS2",
+      "fee": "yes",
+      "manufacturer": "Autel",
+      "motorcar": "yes",
+      "motorcycle": "yes",
+      "name": "Fines - Varna Billa",
+      "name:en": "Fines - Varna Billa",
+      "network": "Fines Charging",
+      "opening_hours": "24/7",
+      "operator": "Финес Енерджи ООД",
+      "operator:wikidata": "Q128904354",
+      "parking:fee": "no",
+      "payment:app": "yes",
+      "ref:fines": "253",
+      "socket:type2_combo": "8",
+      "socket:type2_combo:output": "480 kW",
+      "website": "https://finescharging.com/location/LV-VARNA-IVA2003"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12366997053,
+    "lat": 43.2149797,
+    "lon": 27.8938449,
+    "tags": {
+      "brand": "Billa",
+      "brand:wikidata": "Q537781",
+      "name": "Billa",
+      "opening_hours": "Mo-Su 07:30-22:00",
+      "phone": "+359 52 702 420",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12624735818,
+    "lat": 43.1747492,
+    "lon": 27.887544,
+    "tags": {
+      "bus": "yes",
+      "name": "Зора",
+      "public_transport": "stop_position"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12637844108,
+    "lat": 43.1749457,
+    "lon": 27.8877975,
+    "tags": {
+      "bus": "yes",
+      "name": "Зора /за Варна/",
+      "public_transport": "stop_position"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12668913707,
+    "lat": 43.1748998,
+    "lon": 27.8878847,
+    "tags": {
+      "bench": "no",
+      "bin": "no",
+      "covered": "no",
+      "name": "Зора /за Варна/",
+      "passenger_information_display": "no",
+      "public_transport": "platform",
+      "shelter": "no"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13266395801,
+    "lat": 43.2255357,
+    "lon": 27.8799504,
+    "tags": {
+      "brand": "Бурлекс",
+      "brand:wikidata": "Q124736705",
+      "name": "Бурлекс",
+      "opening_hours": "Mo-Su 07:00-22:00",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13680274425,
+    "lat": 43.2327245,
+    "lon": 27.8662862,
+    "tags": {
+      "access": "yes",
+      "addr:city": "Варна",
+      "amenity": "charging_station",
+      "authentication:app": "yes",
+      "authentication:membership_card": "yes",
+      "branch": "Bulgaria",
+      "brand": "Electrip",
+      "capacity": "2",
+      "charging_station:output": "60",
+      "contact:website": "https://electripglobal.com/",
+      "covered": "no",
+      "description": "2× 60kW DC CCS2",
+      "fee": "yes",
+      "manufacturer": "Electrip",
+      "motorcar": "yes",
+      "name": "Electrip - Technomarket Varna",
+      "name:en": "Electrip - Technomarket Varna",
+      "network": "Electrip",
+      "opening_hours": "24/7",
+      "parking:fee": "no",
+      "payment:app": "yes",
+      "socket:type2_combo": "2",
+      "socket:type2_combo:output": "60"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13763988221,
+    "lat": 43.2466184,
+    "lon": 27.8536484,
+    "tags": {
+      "brand": "Бурлекс",
+      "brand:wikidata": "Q124736705",
+      "name": "Бурлекс",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13970618204,
+    "lat": 43.2275119,
+    "lon": 27.8881695,
+    "tags": {
+      "brand": "dm",
+      "brand:wikidata": "Q266572",
+      "name": "dm",
+      "opening_hours": "Mo-Su 09:00-20:00",
+      "phone": "+359 88 376 4149",
+      "shop": "chemist",
+      "website": "https://www.dm-drogeriemarkt.bg/store/g065/varna/ul-vyara-vkh-b-et-1-1"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13970624601,
+    "lat": 43.2275191,
+    "lon": 27.8879748,
+    "tags": {
+      "brand": "Pepco",
+      "brand:wikidata": "Q11815580",
+      "name": "Pepco",
+      "opening_hours": "Mo-Su 10:00-20:00",
+      "shop": "clothes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14134589967,
+    "lat": 43.232336,
+    "lon": 27.8856085,
+    "tags": {
+      "brand": "Бурлекс",
+      "brand:wikidata": "Q124736705",
+      "name": "Бурлекс",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14134688573,
+    "lat": 43.1841293,
+    "lon": 27.8938181,
+    "tags": {
+      "brand": "Бурлекс",
+      "brand:wikidata": "Q124736705",
+      "name": "Бурлекс",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14134697711,
+    "lat": 43.2513751,
+    "lon": 27.8466211,
+    "tags": {
+      "brand": "Бурлекс",
+      "brand:wikidata": "Q124736705",
+      "name": "Бурлекс",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14135090561,
+    "lat": 43.240368,
+    "lon": 27.8602072,
+    "tags": {
+      "brand": "Бурлекс",
+      "brand:wikidata": "Q124736705",
+      "name": "Бурлекс",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14159120900,
+    "lat": 43.2160177,
+    "lon": 27.8973432,
+    "tags": {
+      "brand": "Lidl",
+      "brand:wikidata": "Q108169047",
+      "name": "Lidl",
+      "name:bg": "Лидл",
+      "name:en": "Lidl",
+      "opening_hours": "Mo-Sa 07:30-21:30; Su 08:00-21:30",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14300186201,
+    "lat": 43.2270521,
+    "lon": 27.8755073,
+    "tags": {
+      "brand": "Billa",
+      "brand:wikidata": "Q537781",
+      "name": "Billa",
+      "shop": "supermarket",
+      "source": "survey"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14426958213,
+    "lat": 43.2353181,
+    "lon": 27.8810804,
+    "tags": {
+      "brand": "Pepco",
+      "brand:wikidata": "Q11815580",
+      "name": "Pepco",
+      "shop": "clothes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14443693621,
+    "lat": 43.2001208,
+    "lon": 27.9158485,
+    "tags": {
+      "addr:city": "Варна",
+      "addr:housenumber": "24",
+      "addr:postcode": "9000",
+      "addr:street": "Дръзки",
+      "contact:facebook": "https://www.facebook.com/FriedmanBulgaria/",
+      "contact:instagram": "https://www.instagram.com/friedman.bulgaria",
+      "contact:linkedin": "https://www.linkedin.com/company/friedman-bulgaria/",
+      "contact:youtube": "https://www.youtube.com/@FriedmanBulgaria",
+      "email": "office@friedmanbulgaria.com",
+      "name": "Friedman Bulgaria",
+      "name:bg": "Фридман България",
+      "name:en": "Friedman Bulgaria",
+      "name:he": "פרידמן בולגריה",
+      "name:ru": "Фридман Болгария",
+      "office": "estate_agent",
+      "opening_hours": "Mo-Su 09:00-19:00",
+      "phone": "+359 88 895 0345",
+      "website": "https://www.friedmanbulgaria.com"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14476696038,
+    "lat": 43.2417079,
+    "lon": 27.8504273,
+    "tags": {
+      "branch": "Варна Владислав Варненчик",
+      "brand": "Kaufland",
+      "brand:wikidata": "Q685967",
+      "name": "Kaufland",
+      "name:bg": "Кауфланд",
+      "name:en": "Kaufland",
+      "opening_hours": "Mo-Sa 07:00-21:30; Su 08:00-21:00",
+      "phone": "+359 52 905 200",
+      "ref": "BG3400",
+      "shop": "supermarket",
+      "website": "https://www.kaufland.bg/moyat-kaufland/uslugi/filiali/varna-vladislav-varnenchik-3400.html"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14476724532,
+    "lat": 43.2022436,
+    "lon": 27.9012066,
+    "tags": {
+      "addr:city": "Варна",
+      "addr:housenumber": "24",
+      "addr:postcode": "9020",
+      "addr:street": "Девня",
+      "branch": "Варна Одесос",
+      "brand": "Kaufland",
+      "brand:wikidata": "Q685967",
+      "check_date": "2024-08-29",
+      "internet_access": "wlan",
+      "name": "Kaufland",
+      "name:bg": "Кауфланд",
+      "name:en": "Kaufland",
+      "opening_hours": "Mo-Sa 07:00-22:00; Su 08:00-22:00",
+      "payment:cash": "yes",
+      "payment:credit_cards": "yes",
+      "payment:debit_cards": "yes",
+      "phone": "+359 80012220",
+      "ref": "BG8300",
+      "shop": "supermarket",
+      "website": "https://www.kaufland.bg/moyat-kaufland/uslugi/filiali/varna-odesos-8300.html",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14476727986,
+    "lat": 43.2353424,
+    "lon": 27.881286,
+    "tags": {
+      "branch": "Варна Възраждане",
+      "brand": "Kaufland",
+      "brand:wikidata": "Q685967",
+      "name": "Kaufland",
+      "name:bg": "Кауфланд",
+      "name:en": "Kaufland",
+      "opening_hours": "Mo-Sa 07:00-22:00; Su 08:00-22:00",
+      "phone": "+359 80012220",
+      "ref": "BG1300",
+      "shop": "supermarket",
+      "website": "https://www.kaufland.bg/moyat-kaufland/uslugi/filiali/varna-vzrazhdane-1300.html",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14476756000,
+    "lat": 43.2211055,
+    "lon": 27.890593,
+    "tags": {
+      "branch": "Варна Трошево",
+      "brand": "Kaufland",
+      "brand:wikidata": "Q685967",
+      "check_date": "2024-08-29",
+      "int_name": "Kaufland",
+      "internet_access": "no",
+      "name": "Kaufland",
+      "name:bg": "Кауфланд",
+      "name:en": "Kaufland",
+      "opening_hours": "Mo-Sa 07:00-22:00; Su 08:00-22:00",
+      "payment:cash": "yes",
+      "payment:credit_cards": "yes",
+      "payment:debit_cards": "yes",
+      "phone": "+359 80012220",
+      "ref": "BG1400",
+      "shop": "supermarket",
+      "website": "https://www.kaufland.bg/moyat-kaufland/uslugi/filiali/varna-troshevo-1400.html",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14476845308,
+    "lat": 43.2224015,
+    "lon": 27.940392,
+    "tags": {
+      "branch": "Варна Бриз",
+      "brand": "Kaufland",
+      "brand:wikidata": "Q685967",
+      "name": "Kaufland",
+      "name:bg": "Кауфланд",
+      "name:en": "Kaufland",
+      "opening_hours": "Mo-Su 08:00-22:00",
+      "phone": "+359 80012220",
+      "ref": "BG8200",
+      "shop": "supermarket",
+      "website": "https://www.kaufland.bg/moyat-kaufland/uslugi/filiali/varna-briz-8200.html"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14510603589,
+    "lat": 43.218136,
+    "lon": 27.8980995,
+    "tags": {
+      "air_conditioning": "yes",
+      "branch": "Варна 2 Гранд мол",
+      "brand": "Техномаркет",
+      "brand:wikidata": "Q7692633",
+      "contact:facebook": "https://www.facebook.com/technomarket",
+      "email": "varna2-grandmall@technomarket.bg",
+      "name": "Техномаркет",
+      "name:bg": "Техномаркет",
+      "name:en": "Technomarket",
+      "opening_hours": "Mo-Su 10:00-21:00",
+      "payment:cards": "yes",
+      "payment:cash": "yes",
+      "phone": "+359 52 702 400",
+      "shop": "electronics",
+      "website": "https://www.technomarket.bg/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 31236843,
+    "center": {
+      "lat": 43.2325883,
+      "lon": 27.8615352
+    },
+    "tags": {
+      "landuse": "commercial",
+      "name": "Метро"
+    }
+  },
+  {
+    "type": "way",
+    "id": 42083668,
+    "center": {
+      "lat": 43.2329864,
+      "lon": 27.8606621
+    },
+    "tags": {
+      "addr:housenumber": "2",
+      "addr:street": "бул. Атанас Москов",
+      "brand": "Metro",
+      "brand:wikidata": "Q13610282",
+      "building": "retail",
+      "building:levels": "1",
+      "name": "Metro",
+      "opening_hours": "24/7",
+      "phone": "+359 52588132",
+      "shop": "wholesale",
+      "website": "https://www.metro.bg/magazini/varna"
+    }
+  },
+  {
+    "type": "way",
+    "id": 42083669,
+    "center": {
+      "lat": 43.2324426,
+      "lon": 27.8648848
+    },
+    "tags": {
+      "branch": "Варна 2",
+      "brand": "Technopolis",
+      "brand:wikidata": "Q28056752",
+      "building": "yes",
+      "contact:phone": "+359 52 822 333",
+      "contact:website": "https://www.technopolis.bg",
+      "name": "Технополис",
+      "name:bg": "Технополис",
+      "name:en": "Technopolis",
+      "opening_hours": "Mo-Fr 09:30-20:30; Sa-Su 09:30-19:30",
+      "shop": "electronics",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 42681910,
+    "center": {
+      "lat": 43.2223357,
+      "lon": 27.9130358
+    },
+    "tags": {
+      "highway": "residential",
+      "lane_markings": "no",
+      "name": "Бели лилии",
+      "name:en": "Beli lilii",
+      "name:prefix": "улица",
+      "oneway": "no",
+      "sidewalk": "left",
+      "surface": "asphalt"
+    }
+  },
+  {
+    "type": "way",
+    "id": 45330646,
+    "center": {
+      "lat": 43.2133962,
+      "lon": 27.9347177
+    },
+    "tags": {
+      "addr:suburb": "кв. Чайка",
+      "brand": "Бурлекс",
+      "brand:wikidata": "Q124736705",
+      "building": "retail",
+      "changing_table": "no",
+      "name": "Бурлекс",
+      "payment:bancomat": "yes",
+      "payment:coins": "yes",
+      "payment:mastercard": "yes",
+      "payment:notes": "yes",
+      "payment:visa": "yes",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "way",
+    "id": 48847859,
+    "center": {
+      "lat": 43.2272627,
+      "lon": 27.8875074
+    },
+    "tags": {
+      "addr:city": "Варна",
+      "addr:housenumber": "176",
+      "addr:postcode": "9000",
+      "addr:street": "бул. Сливница",
+      "brand": "Lidl",
+      "brand:wikidata": "Q108169047",
+      "building": "yes",
+      "building:levels": "1",
+      "name": "Lidl",
+      "name:bg": "Лидл",
+      "opening_hours": "Mo-Sa 08:00-22:00; Su 08:30-21:30",
+      "payment:cards": "yes",
+      "payment:cash": "yes",
+      "payment:contactless": "yes",
+      "ref": "193",
+      "shop": "supermarket",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 97543918,
+    "center": {
+      "lat": 43.2186884,
+      "lon": 27.9282533
+    },
+    "tags": {
+      "cycleway:both": "no",
+      "highway": "residential",
+      "name": "Зора",
+      "name:prefix": "улица",
+      "surface": "asphalt"
+    }
+  },
+  {
+    "type": "way",
+    "id": 103439373,
+    "center": {
+      "lat": 43.2365683,
+      "lon": 27.8821968
+    },
+    "tags": {
+      "addr:city": "Варна",
+      "addr:housenumber": "62",
+      "addr:postcode": "9020",
+      "addr:street": "бул. Република",
+      "branch": "Възраждане",
+      "brand": "Lidl",
+      "brand:wikidata": "Q108169047",
+      "building": "yes",
+      "name": "Lidl",
+      "name:bg": "Лидл",
+      "opening_hours": "Mo-Sa 07:30-22:00; Su 08:30-21:30",
+      "ref": "115",
+      "shop": "supermarket",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 118951788,
+    "center": {
+      "lat": 43.2197638,
+      "lon": 27.9302987
+    },
+    "tags": {
+      "brand": "Бурлекс",
+      "brand:wikidata": "Q124736705",
+      "building": "yes",
+      "name": "Бурлекс",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "way",
+    "id": 148564219,
+    "center": {
+      "lat": 43.246809,
+      "lon": 27.8464546
+    },
+    "tags": {
+      "brand": "Булмаг",
+      "brand:bg": "Булмаг",
+      "brand:en": "BulMag",
+      "brand:wikidata": "Q66133376",
+      "building": "yes",
+      "contact:email": "office@bulmag.org",
+      "contact:facebook": "https://www.facebook.com/bulmag15",
+      "contact:phone": "+359 54 850 850",
+      "contact:website": "https://bulmag.org/",
+      "name": "Булмаг",
+      "name:bg": "Булмаг",
+      "name:en": "BulMag",
+      "opening_hours": "Mo-Sa 08:00-21:30; Su 08:00-21:00",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "way",
+    "id": 149953193,
+    "center": {
+      "lat": 43.2231934,
+      "lon": 27.8793336
+    },
+    "tags": {
+      "addr:housenumber": "7",
+      "addr:street": "Радост",
+      "brand": "Бурлекс",
+      "brand:wikidata": "Q124736705",
+      "building": "yes",
+      "name": "Бурлекс",
+      "opening_hours": "Mo-Su 07:00-22:00",
+      "phone": "+359 88 299 7228",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "way",
+    "id": 175115713,
+    "center": {
+      "lat": 43.2468078,
+      "lon": 27.898452
+    },
+    "tags": {
+      "highway": "residential",
+      "maxspeed": "50",
+      "name": "Лилия",
+      "name:en": "Lilia",
+      "surface": "paved"
+    }
+  },
+  {
+    "type": "way",
+    "id": 175398602,
+    "center": {
+      "lat": 43.2369699,
+      "lon": 27.887106
+    },
+    "tags": {
+      "brand": "Бурлекс",
+      "brand:wikidata": "Q124736705",
+      "building": "yes",
+      "name": "Бурлекс",
+      "shop": "supermarket",
+      "website": "https://www.cba.bg/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 210443625,
+    "center": {
+      "lat": 43.2161715,
+      "lon": 27.9197568
+    },
+    "tags": {
+      "brand": "Булмаг",
+      "brand:wikidata": "Q66133376",
+      "building": "commercial",
+      "name": "Булмаг",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "way",
+    "id": 231458361,
+    "center": {
+      "lat": 43.2237327,
+      "lon": 27.9246307
+    },
+    "tags": {
+      "addr:city": "Варна",
+      "addr:housenumber": "42",
+      "addr:postcode": "9010",
+      "addr:street": "Железни врата",
+      "addr:suburb": "Левски",
+      "building": "retail",
+      "name": "Lilly",
+      "opening_hours": "Mo-Su,PH 08:00-20:00",
+      "shop": "cosmetics"
+    }
+  },
+  {
+    "type": "way",
+    "id": 233082354,
+    "center": {
+      "lat": 43.2451673,
+      "lon": 27.8585349
+    },
+    "tags": {
+      "addr:city": "Варна",
+      "addr:housenumber": "14",
+      "addr:postcode": "9023",
+      "addr:street": "бул. Света Елена",
+      "brand": "Lidl",
+      "brand:wikidata": "Q108169047",
+      "building": "yes",
+      "name": "Lidl",
+      "name:bg": "Лидл",
+      "name:en": "Lidl",
+      "opening_hours": "Mo-Sa 08:00-21:30; Su 08:30-21:00",
+      "payment:cash": "yes",
+      "payment:credit_cards": "yes",
+      "payment:debit_cards": "yes",
+      "payment:mastercard": "yes",
+      "payment:notes": "yes",
+      "payment:visa": "yes",
+      "ref": "138",
+      "shop": "supermarket",
+      "website": "https://www.lidl.bg/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 235500005,
+    "center": {
+      "lat": 43.21951,
+      "lon": 27.8829269
+    },
+    "tags": {
+      "addr:city": "Варна",
+      "addr:postcode": "9009",
+      "brand": "Lidl",
+      "brand:wikidata": "Q108169047",
+      "building": "yes",
+      "name": "Lidl",
+      "name:bg": "Лидл",
+      "name:en": "Lidl",
+      "opening_hours": "Mo-Sa 07:30-22:00; Su 08:30-21:30",
+      "ref": "144",
+      "shop": "supermarket",
+      "toilets:wheelchair": "no",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 255674909,
+    "center": {
+      "lat": 43.2332825,
+      "lon": 27.8939398
+    },
+    "tags": {
+      "branch": "Възраждане 3",
+      "brand": "Бурлекс",
+      "brand:bg": "Бурлекс",
+      "brand:en": "Burlex",
+      "brand:wikidata": "Q124736705",
+      "building": "yes",
+      "name": "Бурлекс",
+      "name:bg": "Бурлекс",
+      "name:en": "Burlex",
+      "operator": "ЦБА България",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "way",
+    "id": 261075731,
+    "center": {
+      "lat": 43.1833303,
+      "lon": 27.8010422
+    },
+    "tags": {
+      "cables": "6",
+      "circuits": "2",
+      "name": "Лилия-Гларус",
+      "name:en": "Lilia-Glarus",
+      "power": "line",
+      "voltage": "110000",
+      "wires": "single"
+    }
+  },
+  {
+    "type": "way",
+    "id": 263169946,
+    "center": {
+      "lat": 43.222843,
+      "lon": 27.9285055
+    },
+    "tags": {
+      "addr:housenumber": "40",
+      "addr:street": "Мир",
+      "brand": "Бурлекс",
+      "brand:wikidata": "Q124736705",
+      "building": "commercial",
+      "building:levels": "1",
+      "check_date": "2026-05-22",
+      "internet_access": "no",
+      "name": "Бурлекс",
+      "opening_hours": "Mo-Su 07:30-21:30",
+      "payment:cash": "yes",
+      "payment:credit_cards": "yes",
+      "payment:debit_cards": "yes",
+      "roof:shape": "flat",
+      "shop": "supermarket",
+      "wheelchair": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 386127111,
+    "center": {
+      "lat": 43.2211797,
+      "lon": 27.8737166
+    },
+    "tags": {
+      "branch": "Варна",
+      "brand": "Technopolis",
+      "brand:wikidata": "Q28056752",
+      "building": "yes",
+      "contact:phone": "+359 52 509 060",
+      "contact:website": "https://www.technopolis.bg",
+      "name": "Технополис",
+      "name:bg": "Технополис",
+      "name:en": "Technopolis",
+      "opening_hours": "Mo-Fr 09:30-20:30; Sa-Su 09:30-19:30",
+      "shop": "electronics"
+    }
+  },
+  {
+    "type": "way",
+    "id": 386128425,
+    "center": {
+      "lat": 43.2205625,
+      "lon": 27.8731424
+    },
+    "tags": {
+      "addr:city": "Варна",
+      "addr:housenumber": "49",
+      "addr:street": "бул. Република",
+      "branch": "Варна",
+      "brand": "Praktiker",
+      "brand:wikidata": "Q110399491",
+      "building": "yes",
+      "contact:email": "eshop@eshop.praktiker.bg",
+      "contact:facebook": "https://www.facebook.com/PraktikerBG",
+      "contact:instagram": "https://www.instagram.com/praktikerbg",
+      "contact:linkedin": "https://www.linkedin.com/company/praktikerbg",
+      "contact:phone": "+359 52 579 120",
+      "contact:website": "https://praktiker.bg/bg",
+      "name": "Praktiker",
+      "name:bg": "Практикер",
+      "name:en": "Praktiker",
+      "opening_hours": "Mo-Sa 08:00-21:00; Su 08:30-20:00",
+      "operator": "Практикер Ритейл ЕООД",
+      "shop": "doityourself"
+    }
+  },
+  {
+    "type": "way",
+    "id": 435324436,
+    "center": {
+      "lat": 43.2324404,
+      "lon": 27.8661279
+    },
+    "tags": {
+      "branch": "Варна",
+      "brand": "Техномаркет",
+      "brand:wikidata": "Q7692633",
+      "building": "yes",
+      "email": "tmvarna1@technomarket.bg",
+      "name": "Техномаркет",
+      "name:bg": "Техномаркет",
+      "name:en": "Technomarket",
+      "opening_hours": "Mo-Sa 10:00-20:00; Su 10:00-19:30",
+      "phone": "+359 87 996 7765",
+      "shop": "electronics",
+      "website": "https://www.technomarket.bg/magazini/varna/tehnomarket-varna",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 442772485,
+    "center": {
+      "lat": 43.227042,
+      "lon": 27.9185567
+    },
+    "tags": {
+      "addr:city": "Варна",
+      "addr:postcode": "9000",
+      "brand": "Billa",
+      "brand:wikidata": "Q537781",
+      "building": "yes",
+      "name": "Billa",
+      "opening_hours": "Mo-Su 07:30-22:00",
+      "phone": "+359 52 705 930",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "way",
+    "id": 563157518,
+    "center": {
+      "lat": 43.2247842,
+      "lon": 27.9307205
+    },
+    "tags": {
+      "addr:housenumber": "45",
+      "addr:street": "Мир",
+      "building": "retail",
+      "building:levels": "1",
+      "landuse": "retail",
+      "name": "Лидл Мир"
+    }
+  },
+  {
+    "type": "way",
+    "id": 575091456,
+    "center": {
+      "lat": 43.2220259,
+      "lon": 27.9405728
+    },
+    "tags": {
+      "access": "customers",
+      "amenity": "parking",
+      "name": "Kaufland",
+      "parking": "surface"
+    }
+  },
+  {
+    "type": "way",
+    "id": 685053670,
+    "center": {
+      "lat": 43.2312253,
+      "lon": 28.0054082
+    },
+    "tags": {
+      "addr:city": "курортен комплекс „Св. Константин и Елена“",
+      "addr:housenumber": "6",
+      "addr:postcode": "9000",
+      "addr:street": "68-ма",
+      "brand": "Lidl",
+      "brand:wikidata": "Q108169047",
+      "building": "yes",
+      "name": "Lidl",
+      "name:bg": "Лидл",
+      "opening_hours": "Mo-Sa 08:00-22:30; Su 08:00-22:00",
+      "ref": "191",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "way",
+    "id": 689369317,
+    "center": {
+      "lat": 43.2153944,
+      "lon": 27.9154824
+    },
+    "tags": {
+      "addr:city": "Варна",
+      "addr:postcode": "9000",
+      "brand": "Lidl",
+      "brand:wikidata": "Q108169047",
+      "building": "yes",
+      "check_date": "2024-08-29",
+      "internet_access": "no",
+      "name": "Lidl",
+      "name:bg": "Лидл",
+      "opening_hours": "Mo-Sa 07:00-22:30; Su 08:00-22:00",
+      "payment:cash": "yes",
+      "payment:credit_cards": "yes",
+      "payment:debit_cards": "yes",
+      "ref": "192",
+      "shop": "supermarket",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 702600237,
+    "center": {
+      "lat": 43.2240269,
+      "lon": 27.9019266
+    },
+    "tags": {
+      "brand": "Бурлекс",
+      "brand:wikidata": "Q124736705",
+      "building": "yes",
+      "name": "Бурлекс",
+      "opening_hours": "Mo-Su 08:00-22:00",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "way",
+    "id": 924826935,
+    "center": {
+      "lat": 43.2233324,
+      "lon": 27.9126652
+    },
+    "tags": {
+      "highway": "residential",
+      "lane_markings": "no",
+      "lit": "yes",
+      "name": "Бели лилии",
+      "name:en": "Beli lilii",
+      "name:prefix": "улица",
+      "oneway": "no",
+      "sidewalk": "both",
+      "surface": "asphalt"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1016681733,
+    "center": {
+      "lat": 43.2209941,
+      "lon": 27.8985903
+    },
+    "tags": {
+      "brand": "Billa",
+      "brand:wikidata": "Q537781",
+      "building": "retail",
+      "landuse": "commercial",
+      "name": "Billa",
+      "opening_hours": "Mo-Su 07:30-22:00",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1037397673,
+    "center": {
+      "lat": 43.1772209,
+      "lon": 27.9056729
+    },
+    "tags": {
+      "addr:city": "Варна",
+      "addr:postcode": "9000",
+      "brand": "Lidl",
+      "brand:wikidata": "Q108169047",
+      "building": "yes",
+      "check_date": "2023-04-14",
+      "internet_access": "no",
+      "name": "Lidl",
+      "name:bg": "Лидл",
+      "opening_hours": "Mo-Su 08:00-22:00",
+      "payment:mastercard": "yes",
+      "payment:visa": "yes",
+      "ref": "204",
+      "shop": "supermarket",
+      "website": "https://lidl.bg",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1081149199,
+    "center": {
+      "lat": 43.2179423,
+      "lon": 27.930174
+    },
+    "tags": {
+      "highway": "residential",
+      "int_name": "Zora",
+      "lane_markings": "no",
+      "maxspeed:type": "BG:urban",
+      "name": "Зора",
+      "name:en": "Zora",
+      "parking:both": "on_kerb",
+      "parking:both:orientation": "perpendicular",
+      "sidewalk": "no",
+      "smoothness": "bad",
+      "surface": "asphalt"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1208210598,
+    "center": {
+      "lat": 43.232446,
+      "lon": 27.8895271
+    },
+    "tags": {
+      "addr:city": "Варна",
+      "addr:postcode": "9000",
+      "brand": "Billa",
+      "brand:wikidata": "Q537781",
+      "building": "yes",
+      "check_date": "2025-10-23",
+      "name": "Billa",
+      "opening_hours": "Mo-Su 07:30-22:00",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1330349018,
+    "center": {
+      "lat": 43.223831,
+      "lon": 27.9124989
+    },
+    "tags": {
+      "highway": "residential",
+      "lane_markings": "no",
+      "lanes": "1",
+      "lit": "yes",
+      "name": "Бели лилии",
+      "name:en": "Beli lilii",
+      "name:prefix": "улица",
+      "oneway": "no",
+      "sidewalk": "both",
+      "surface": "asphalt"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1330349019,
+    "center": {
+      "lat": 43.2242651,
+      "lon": 27.9123961
+    },
+    "tags": {
+      "highway": "footway",
+      "lane_markings": "no",
+      "lit": "yes",
+      "name": "Бели лилии",
+      "name:en": "Beli lilii",
+      "oneway": "no",
+      "sidewalk": "both",
+      "surface": "asphalt"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1330349020,
+    "center": {
+      "lat": 43.224146,
+      "lon": 27.9124407
+    },
+    "tags": {
+      "highway": "service",
+      "lane_markings": "no",
+      "lanes": "1",
+      "lit": "yes",
+      "name": "Бели лилии",
+      "name:en": "Beli lilii",
+      "oneway": "no",
+      "service": "parking_aisle",
+      "surface": "concrete:plates"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 9094041,
+    "center": {
+      "lat": 43.2011991,
+      "lon": 27.9095277
+    },
+    "tags": {
+      "from": "Обръщач Бриз",
+      "name": "Линия 12 (Бриз -> Зора)",
+      "name:de": "Linie 12",
+      "network": "Градски транспорт Варна",
+      "operator": "Градски транспорт ЕАД - Варна",
+      "public_transport:version": "2",
+      "ref": "12",
+      "route": "bus",
+      "to": "Зора",
+      "type": "route"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 16199555,
+    "center": {
+      "lat": 43.2007407,
+      "lon": 27.910016
+    },
+    "tags": {
+      "from": "Зора",
+      "name": "Линия 12 (Зора -> Бриз)",
+      "name:de": "Linie 12",
+      "network": "Градски транспорт Варна",
+      "operator": "Градски транспорт ЕАД - Варна",
+      "public_transport:version": "2",
+      "ref": "12",
+      "route": "bus",
+      "to": "Обръщач Бриз",
+      "type": "route"
+    }
+  }
+]

@@ -1,0 +1,7 @@
+pipeline/data/offers.sqlite
+pipeline/data/cache/*
+!pipeline/data/cache/varna_osm_stores.json
+!pipeline/data/cache/varna_chains_osm.json
+pipeline/data/mobile/
+**/__pycache__/
+*.pyc

@@ -1,0 +1,43 @@
+name: Daily General Deals Catalog Sync
+
+on:
+  schedule:
+    # Daily at 05:30 UTC (07:30 EET / 08:30 EEST)
+    - cron: '30 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: pipeline/requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r pipeline/requirements.txt
+
+      - name: Run General Deals ingest & export bundle
+        run: python pipeline/run_ci_sync.py
+
+      - name: Commit and push updated bundle if changed
+        run: |
+          if git diff --quiet docs/manifest.json docs/varna_mobile.sqlite.gz docs/varna_bundle.json.gz; then
+            echo "No catalog changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/manifest.json docs/varna_mobile.sqlite.gz docs/varna_bundle.json.gz
+          git commit -m "chore(data): daily General Deals bundle $(date -u +%Y-%m-%d)"
+          git push
