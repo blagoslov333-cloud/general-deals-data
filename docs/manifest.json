@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "bundle_version": "2026.12.30.0137",
-  "generated_at": "2026-12-30T01:37:02+02:00",
+  "bundle_version": "2026.12.30.1503",
+  "generated_at": "2026-12-30T15:03:52+02:00",
   "city": "Варна",
   "extra_spend_usd": 0.0,
   "capabilities": [
@@ -121,21 +121,21 @@
     "shops": 14,
     "brochures": 20,
     "stores": 105,
-    "offers_canonical": 2161,
-    "offer_variants": 799
+    "offers_canonical": 2224,
+    "offer_variants": 801
   },
   "files": {
     "sqlite_gz": {
       "filename": "varna_mobile.sqlite.gz",
-      "raw_bytes": 2191360,
-      "gzip_bytes": 482591,
-      "sha256": "142d137f495bb4915d6222b67592df2f91dadf09ee92f59a44f635e6a09535d9"
+      "raw_bytes": 2232320,
+      "gzip_bytes": 491247,
+      "sha256": "a59e8bdd5f0c5bbe5e6ccdf96103c764383b9b8f99a94c9ea64b3ccb6bc4ac41"
     },
     "json_gz": {
       "filename": "varna_bundle.json.gz",
-      "raw_bytes": 369620,
-      "gzip_bytes": 94250,
-      "sha256": "de5b7bc3cfcd64195a720cb0717af7289c73a72ace89efbb29fd72fd6ab78688"
+      "raw_bytes": 381389,
+      "gzip_bytes": 96689,
+      "sha256": "b7155813c4d3e993f047df6125e0b9704d31ff1afa1f2b5b36bf1cbc1e5b6c61"
     }
   }
 }
