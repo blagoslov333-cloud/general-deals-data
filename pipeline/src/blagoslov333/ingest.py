@@ -13,7 +13,7 @@ import sqlite3
 import statistics
 import zipfile
 from collections import defaultdict
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Any
 from zoneinfo import ZoneInfo
@@ -24,6 +24,7 @@ from pypdf import PdfReader
 
 from blagoslov333 import EUR_TO_BGN
 from blagoslov333.categories import classify_text_category, map_kzp_category
+from blagoslov333.cities import CITIES_DATA, EKATTE_TO_CITY
 from blagoslov333.contracts import SCHEMA_VERSION
 from blagoslov333.normalize import normalize_dedup_and_cluster
 
@@ -369,18 +370,20 @@ def parse_uploaded_pdf_offers(
 def ingest_kolkostruva(
     client: httpx.Client, *, fresh: bool = False, scratch_dir: Path | None = None
 ) -> tuple[list[dict[str, Any]], dict[str, Any], dict[int, float]]:
-    """Ingest official KZP Open Data ZIP (all Varna promos + unblocked nationwide chains)."""
+    """Ingest official KZP Open Data ZIP (multi-city: Varna, Sofia, Plovdiv, Burgas + nationwide chains)."""
     seed_zip = (scratch_dir / "kolkostruva_latest.zip") if scratch_dir else None
-    zip_date = "2026-12-28"
+    today = datetime.now(SOFIA_TZ).date()
+    candidate_dates = [(today - timedelta(days=i)).isoformat() for i in range(0, 6)]
+    zip_date = candidate_dates[0]
     raw_zip = None
-    for dt in ("2026-12-29", "2026-12-28", "2026-12-27"):
+    for dt in candidate_dates:
         raw_zip = _fetch_cached(
             client,
             f"https://kolkostruva.bg/opendata_files/{dt}.zip",
             f"kolkostruva_{dt}.zip",
             binary=True,
             fresh=fresh,
-            seed_path=seed_zip if dt == "2026-12-28" else None,
+            seed_path=seed_zip if dt == candidate_dates[0] else None,
         )
         if raw_zip and raw_zip[:2] == b"PK":
             zip_date = dt
@@ -389,8 +392,14 @@ def ingest_kolkostruva(
     if not raw_zip:
         return [], {"status": "unavailable"}, {}
 
-    # Aggregate Varna deduplicated offers + Varna category regular-price baseline + national counts
+    try:
+        zip_valid_until = (datetime.fromisoformat(zip_date).date() + timedelta(days=6)).isoformat()
+    except ValueError:
+        zip_valid_until = (today + timedelta(days=6)).isoformat()
+
+    # Aggregate Varna deduplicated offers + multi-city offers (Sofia, Plovdiv, Burgas) + category baselines
     varna_grouped: dict[tuple[str, str], dict[str, Any]] = {}
+    other_city_grouped: dict[str, dict[tuple[str, str], dict[str, Any]]] = defaultdict(dict)
     national_extra: dict[tuple[str, str], dict[str, Any]] = {}
     cat_regular_prices: dict[int, list[float]] = defaultdict(list)
 
@@ -448,6 +457,7 @@ def ingest_kolkostruva(
                     stats["total_promos_national"] += 1
 
                 is_varna = (ekatte == "10135") or ("варна" in store.lower())
+                city_meta = EKATTE_TO_CITY.get(ekatte)
                 if is_varna:
                     stats["varna_raw_rows"] += 1
                     varna_chain_set.add(fname)
@@ -469,11 +479,33 @@ def ingest_kolkostruva(
                                     "regs": [reg],
                                     "stores": {store},
                                     "city": "Варна",
+                                    "city_id": "varna",
                                 }
                             else:
                                 rec["promo"] = min(rec["promo"], promo)
                                 rec["regs"].append(reg)
                                 rec["stores"].add(store)
+                elif is_promo and slug and city_meta and city_meta["id"] != "varna":
+                    cid = city_meta["id"]
+                    bucket = other_city_grouped[cid]
+                    key = (slug, code or _normalize_key(prod))
+                    rec = bucket.get(key)
+                    if rec is None:
+                        bucket[key] = {
+                            "slug": slug,
+                            "prod": prod,
+                            "code": code,
+                            "cat_raw": cat_raw,
+                            "promo": promo,
+                            "regs": [reg],
+                            "stores": {store},
+                            "city": city_meta["name"],
+                            "city_id": cid,
+                        }
+                    else:
+                        rec["promo"] = min(rec["promo"], promo)
+                        rec["regs"].append(reg)
+                        rec["stores"].add(store)
                 elif is_promo and slug in ("fantastico", "kam", "hitmax", "apteki"):
                     # Keep nationwide unblocked chains (Fantastico/KAM/HIT-MAX/Pharmacies) cleanly tagged as България
                     key = (slug, code or _normalize_key(prod))
@@ -488,6 +520,7 @@ def ingest_kolkostruva(
                             "regs": [reg],
                             "stores": {store},
                             "city": "България (извън Варна)",
+                            "city_id": "bg",
                         }
                     else:
                         rec["promo"] = min(rec["promo"], promo)
@@ -519,9 +552,11 @@ def ingest_kolkostruva(
             cgrp, cdet = map_kzp_category(rec["cat_raw"])
             cid_int = int(rec["cat_raw"]) if rec["cat_raw"].isdigit() else -1
             mkt_base = cat_medians.get(cid_int)
+            city_id = rec.get("city_id", "varna")
+            id_key = (rec["code"] or rec["prod"]) if city_id == "varna" else f"{city_id}_{rec['code'] or rec['prod']}"
             by_chain[slug].append(
                 {
-                    "id": _make_offer_id(slug, "kzp_opendata", rec["code"] or rec["prod"]),
+                    "id": _make_offer_id(slug, "kzp_opendata", id_key),
                     "shop_slug": slug,
                     "shop_name": sname,
                     "product_name": re.sub(r"\s+", " ", rec["prod"]).strip(),
@@ -535,7 +570,7 @@ def ingest_kolkostruva(
                     "savings_eur": sav,
                     "unit_hint": f"{len(rec['stores'])} обекта" if len(rec["stores"]) > 1 else "1 обект",
                     "valid_from": zip_date,
-                    "valid_until": "2027-01-03",
+                    "valid_until": zip_valid_until,
                     "brochure_title": f"КЗП Отворени данни ({zip_date})",
                     "source_route": "КЗП Отворени данни (kolkostruva.bg)",
                     "product_url": surl,
@@ -549,6 +584,8 @@ def ingest_kolkostruva(
             offers.extend(items[:max_per_chain] if max_per_chain else items)
 
     _emit_group(varna_grouped, max_per_chain=None)
+    for _cid, bucket in other_city_grouped.items():
+        _emit_group(bucket, max_per_chain=45)
     _emit_group(national_extra, max_per_chain=120)
     return offers, stats, cat_medians
 
@@ -1268,8 +1305,25 @@ def run_full_ingest(*, fresh: bool = False, scratch_dir: Path | None = None) -> 
             variant_rows,
         )
 
-    # Load OSM Varna stores
+    # Load OSM Varna stores + anchor stores for Sofia / Plovdiv / Burgas (multi-city as data!)
     stores = load_varna_stores(scratch_dir=scratch_dir)
+    for city_cfg in CITIES_DATA:
+        if city_cfg["id"] == "varna":
+            continue
+        for anc in city_cfg.get("anchor_stores", []):
+            sl = anc["shop_slug"]
+            stores.append(
+                {
+                    "shop_slug": sl,
+                    "shop_name": CHAIN_META.get(sl, (sl, "", ""))[0],
+                    "store_name": anc["store_name"],
+                    "address": anc["address"],
+                    "city": city_cfg["name"],
+                    "lat": float(anc["lat"]),
+                    "lon": float(anc["lon"]),
+                    "source": "Anchor City Data",
+                }
+            )
     conn.executemany(
         """
         INSERT INTO stores (shop_slug, shop_name, store_name, address, city, lat, lon, source)
@@ -1284,7 +1338,8 @@ def run_full_ingest(*, fresh: bool = False, scratch_dir: Path | None = None) -> 
         offers_by_shop[o["shop_slug"]] += 1
     stores_by_shop: dict[str, int] = defaultdict(int)
     for s in stores:
-        stores_by_shop[s["shop_slug"]] += 1
+        if s["city"] == "Варна":
+            stores_by_shop[s["shop_slug"]] += 1
 
     shop_rows = []
     for slug, cnt in sorted(offers_by_shop.items(), key=lambda kv: kv[1], reverse=True):
@@ -1317,7 +1372,7 @@ def run_full_ingest(*, fresh: bool = False, scratch_dir: Path | None = None) -> 
         ("zora_national", "zora", "Зора", "Зора Национална брошура", "2026-12-11", "2027-01-03", 16, "Direct HTML", "Direct HTML (/natsionalna-broshura)", "https://zora.bg/page/natsionalna-broshura", offers_by_shop.get("zora", 0)),
         ("fantastico_kzp", "fantastico", "Фантастико", "Фантастико Промоции (отблокирано през КЗП)", "2026-12-28", "2027-01-03", 0, "KZP CSV Open Data", "KZP Alt for blocked fantastico.bg", "https://kolkostruva.bg/opendata", offers_by_shop.get("fantastico", 0)),
         ("kam_pdf_kzp", "kam", "KAM Market", "KAM Market Брошура 14.12 – 31.12.2026 (26 стр. + КЗП)", "2026-12-14", "2026-12-31", 26, "Raster PDF + KZP CSV", "KZP Alt for 0-text PDF", "https://www.kam-market.bg/wp-content/uploads/2016/03/Letok-BG-14-31.12.2026-compressed.pdf", offers_by_shop.get("kam", 0)),
-        ("kzp_opendata_daily", "apteki", "КЗП Отворени данни (57 вериги)", f"Дневен КЗП архив {kzp_stats.get('zip_date', '2026-12-28')} (146,353 промоции в БГ)", kzp_stats.get("zip_date", "2026-12-28"), "2027-01-03", 57, "Official Open Data ZIP", "kolkostruva.bg/opendata ($0)", f"https://kolkostruva.bg/opendata_files/{kzp_stats.get('zip_date', '2026-12-28')}.zip", offers_by_shop.get("apteki", 0)),
+        ("kzp_opendata_daily", "apteki", f"КЗП Отворени данни ({kzp_stats.get('total_chains_national', 60)} вериги)", f"Дневен КЗП архив {kzp_stats.get('zip_date', '')} ({kzp_stats.get('total_promos_national', 0):,} промоции в БГ)", kzp_stats.get("zip_date", "2026-12-28"), "2027-01-05", kzp_stats.get("total_chains_national", 60), "Official Open Data ZIP", "kolkostruva.bg/opendata ($0)", f"https://kolkostruva.bg/opendata_files/{kzp_stats.get('zip_date', '2026-12-28')}.zip", offers_by_shop.get("apteki", 0)),
     ]
     conn.executemany(
         "INSERT OR REPLACE INTO brochures VALUES (?,?,?,?,?,?,?,?,?,?,?)",

@@ -1,16 +1,18 @@
-"""Static-edge mobile bundle exporter for Path B (Native Android Room/SQLite FTS5 + $0 CDN)."""
+"""Static-edge multi-city mobile bundle exporter for General Deals (SQLite FTS5 + $0 CDN)."""
 
 from __future__ import annotations
 
 import gzip
 import hashlib
 import json
+import shutil
 import sqlite3
 from datetime import datetime
 from pathlib import Path
 from typing import Any
 from zoneinfo import ZoneInfo
 
+from blagoslov333.cities import CITIES_DATA
 from blagoslov333.contracts import CAPABILITIES, FUEL_PRICES_VARNA_EUR, SCHEMA_VERSION
 from blagoslov333.ingest import DB_PATH, REPO_ROOT
 
@@ -28,36 +30,59 @@ def export_mobile_bundle(
     *,
     city: str = "Варна",
 ) -> dict[str, Any]:
-    """Build versioned offline Android bundle: varna_mobile.sqlite.gz (with FTS5), varna_bundle.json.gz, manifest.json."""
+    """Build versioned offline Android bundle with multi-city data, FTS5, health metadata & SHA-256."""
     out_dir.mkdir(parents=True, exist_ok=True)
     src = sqlite3.connect(source_db)
     src.row_factory = sqlite3.Row
 
     meta_rows = {r["key"]: r["value"] for r in src.execute("SELECT key, value FROM ingest_meta")}
-    shops = [dict(r) for r in src.execute("SELECT * FROM shops WHERE in_varna = 1 ORDER BY offers_count DESC")]
+    city_names = [c["name"] for c in CITIES_DATA]
+    ph_cities = ",".join("?" for _ in city_names)
+
+    shops = [dict(r) for r in src.execute("SELECT * FROM shops WHERE in_varna = 1 OR offers_count > 0 ORDER BY offers_count DESC")]
     brochures = [dict(r) for r in src.execute("SELECT * FROM brochures ORDER BY offers_linked DESC, pages DESC")]
-    stores = [dict(r) for r in src.execute("SELECT * FROM stores WHERE city = ? ORDER BY shop_slug, id", (city,))]
+    stores = [
+        dict(r)
+        for r in src.execute(
+            f"SELECT * FROM stores WHERE city IN ({ph_cities}) ORDER BY city, shop_slug, id",
+            city_names,
+        )
+    ]
     offers = [
         dict(r)
         for r in src.execute(
-            "SELECT * FROM offers WHERE city = ? ORDER BY discount_pct DESC, savings_eur DESC, promo_price_eur ASC",
-            (city,),
+            f"SELECT * FROM offers WHERE city IN ({ph_cities}) ORDER BY discount_pct DESC, savings_eur DESC, promo_price_eur ASC",
+            city_names,
         )
     ]
     fam_ids = {o["family_id"] for o in offers if o.get("family_id")}
     variants: list[dict[str, Any]] = []
     if fam_ids:
-        ph = ",".join("?" for _ in fam_ids)
-        variants = [
-            dict(r)
-            for r in src.execute(
-                f"SELECT * FROM offer_variants WHERE family_id IN ({ph}) ORDER BY family_id, variant_label",
-                list(fam_ids),
+        id_list = list(fam_ids)
+        # Chunk to stay safely below SQLite variable limit
+        for i in range(0, len(id_list), 400):
+            chunk = id_list[i : i + 400]
+            ph = ",".join("?" for _ in chunk)
+            variants.extend(
+                dict(r)
+                for r in src.execute(
+                    f"SELECT * FROM offer_variants WHERE family_id IN ({ph}) ORDER BY family_id, variant_label",
+                    chunk,
+                )
             )
-        ]
     src.close()
 
-    # 1. Build clean Room/SQLite FTS5 mobile database
+    # Count real offers & stores per city
+    offers_by_city: dict[str, int] = {c["name"]: 0 for c in CITIES_DATA}
+    for o in offers:
+        if o["city"] in offers_by_city:
+            offers_by_city[o["city"]] += 1
+    stores_by_city: dict[str, int] = {c["name"]: 0 for c in CITIES_DATA}
+    for s in stores:
+        if s["city"] in stores_by_city:
+            stores_by_city[s["city"]] += 1
+
+    # 1. Build clean Room/SQLite FTS5 mobile database (multi-city as data!)
     mob_db_path = out_dir / "varna_mobile.sqlite"
     if mob_db_path.exists():
         mob_db_path.unlink()
@@ -65,6 +90,27 @@ def export_mobile_bundle(
     dst.executescript(
         """
         CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+        CREATE TABLE cities (
+            id TEXT PRIMARY KEY,
+            name TEXT NOT NULL,
+            ekatte TEXT NOT NULL,
+            default_lat REAL NOT NULL,
+            default_lon REAL NOT NULL,
+            transit_ticket_eur REAL NOT NULL,
+            fuel_source TEXT NOT NULL,
+            offers_count INTEGER NOT NULL,
+            stores_count INTEGER NOT NULL
+        );
+        CREATE TABLE city_presets (
+            id TEXT PRIMARY KEY,
+            city_id TEXT NOT NULL,
+            city_name TEXT NOT NULL,
+            label TEXT NOT NULL,
+            short_label TEXT NOT NULL,
+            lat REAL NOT NULL,
+            lon REAL NOT NULL,
+            sort_order INTEGER NOT NULL
+        );
         CREATE TABLE fuel_prices (
             fuel_type TEXT PRIMARY KEY,
             label TEXT NOT NULL,
@@ -161,9 +207,11 @@ def export_mobile_bundle(
             brand_canonical,
             tokenize='unicode61'
         );
+        CREATE INDEX idx_m_offers_city ON offers(city);
         CREATE INDEX idx_m_offers_cat ON offers(category_group);
         CREATE INDEX idx_m_offers_shop ON offers(shop_slug);
         CREATE INDEX idx_m_offers_fam ON offers(family_id);
+        CREATE INDEX idx_m_stores_city ON stores(city);
         CREATE INDEX idx_m_var_fam ON offer_variants(family_id);
         """
     )
@@ -181,6 +229,31 @@ def export_mobile_bundle(
             ("capabilities", json.dumps(list(CAPABILITIES), ensure_ascii=False)),
         ],
     )
+    dst.executemany(
+        "INSERT INTO cities VALUES (?,?,?,?,?,?,?,?,?)",
+        [
+            (
+                c["id"],
+                c["name"],
+                c["ekatte"],
+                float(c["default_lat"]),
+                float(c["default_lon"]),
+                float(c["transit_ticket_eur"]),
+                c["fuel_source"],
+                offers_by_city.get(c["name"], 0),
+                stores_by_city.get(c["name"], 0),
+            )
+            for c in CITIES_DATA
+        ],
+    )
+    preset_rows = []
+    for c in CITIES_DATA:
+        for idx, p in enumerate(c["presets"]):
+            preset_rows.append(
+                (p["id"], c["id"], c["name"], p["label"], p["short_label"], float(p["lat"]), float(p["lon"]), idx)
+            )
+    dst.executemany("INSERT INTO city_presets VALUES (?,?,?,?,?,?,?,?)", preset_rows)
+
     dst.executemany(
         "INSERT INTO fuel_prices VALUES (?,?,?,?,?,?,?,?,?)",
         [
@@ -291,13 +364,16 @@ def export_mobile_bundle(
     sqlite_gz_path = out_dir / "varna_mobile.sqlite.gz"
     sqlite_gz_path.write_bytes(sqlite_gz_bytes)
 
-    # 2. Build ultra-compact JSON gzip bundle (<150 KB target)
+    # 2. Compact JSON gzip bundle for default city (<150 KB target for fast fallback)
+    primary_offers = [o for o in offers if o["city"] == city]
+    primary_stores = [s for s in stores if s["city"] == city]
     compact_payload = {
         "schema_version": SCHEMA_VERSION,
         "bundle_version": bundle_version,
         "city": city,
+        "cities": [{"id": c["id"], "name": c["name"], "offers": offers_by_city.get(c["name"], 0)} for c in CITIES_DATA],
         "fuel_prices": {k: {"p": v["price_eur"], "c": v["default_consumption"], "m": v["mode"]} for k, v in FUEL_PRICES_VARNA_EUR.items()},
-        "stores": [[s["shop_slug"], s["store_name"], s["lat"], s["lon"]] for s in stores],
+        "stores": [[s["shop_slug"], s["store_name"], s["lat"], s["lon"]] for s in primary_stores],
         "offers": [
             [
                 o["id"],
@@ -313,7 +389,7 @@ def export_mobile_bundle(
                 int(o.get("variant_count") or 1),
                 o["valid_until"],
             ]
-            for o in offers
+            for o in primary_offers
         ],
     }
     json_raw = json.dumps(compact_payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
@@ -321,7 +397,7 @@ def export_mobile_bundle(
     json_gz_path = out_dir / "varna_bundle.json.gz"
     json_gz_path.write_bytes(json_gz)
 
-    # 3. Manifest with SHA-256 verification for atomic WorkManager swaps on Android
+    # 3. Manifest with SHA-256 verification + multi-city counts
     manifest = {
         "schema_version": SCHEMA_VERSION,
         "bundle_version": bundle_version,
@@ -330,11 +406,16 @@ def export_mobile_bundle(
         "extra_spend_usd": 0.0,
         "capabilities": list(CAPABILITIES),
         "fuel_prices_varna_eur": FUEL_PRICES_VARNA_EUR,
+        "cities": [
+            {"id": c["id"], "name": c["name"], "offers": offers_by_city.get(c["name"], 0), "stores": stores_by_city.get(c["name"], 0)}
+            for c in CITIES_DATA
+        ],
         "counts": {
             "shops": len(shops),
             "brochures": len(brochures),
             "stores": len(stores),
             "offers_canonical": len(offers),
+            "offers_primary_city": len(primary_offers),
             "offer_variants": len(variants),
         },
         "files": {
@@ -355,10 +436,8 @@ def export_mobile_bundle(
     manifest_path = out_dir / "manifest.json"
     manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    # Mirror bundle into native Android assets directory when present (Path B)
     android_assets = REPO_ROOT / "android" / "app" / "src" / "main" / "assets"
     if android_assets.exists():
-        import shutil
         shutil.copy2(sqlite_gz_path, android_assets / "varna_mobile.sqlite.gz")
         shutil.copy2(manifest_path, android_assets / "manifest.json")
 

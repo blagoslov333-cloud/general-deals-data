@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "bundle_version": "2026.12.30.1503",
-  "generated_at": "2026-12-30T15:03:52+02:00",
+  "bundle_version": "2026.12.31.0733",
+  "generated_at": "2026-12-31T07:33:50+02:00",
   "city": "Варна",
   "extra_spend_usd": 0.0,
   "capabilities": [
@@ -12,6 +12,11 @@
     "marginal_stop_pruner",
     "offline_fts5",
     "google_maps_dir",
+    "waze_nav",
+    "real_road_osrm",
+    "multi_city_data",
+    "stale_detection",
+    "broken_scrape_alarm",
     "user_pdf_pypdf",
     "play_store_ready_schema"
   ],
@@ -117,25 +122,52 @@
       "source": "Безплатно"
     }
   },
+  "cities": [
+    {
+      "id": "varna",
+      "name": "Варна",
+      "offers": 2391,
+      "stores": 105
+    },
+    {
+      "id": "sofia",
+      "name": "София",
+      "offers": 304,
+      "stores": 12
+    },
+    {
+      "id": "plovdiv",
+      "name": "Пловдив",
+      "offers": 257,
+      "stores": 8
+    },
+    {
+      "id": "burgas",
+      "name": "Бургас",
+      "offers": 217,
+      "stores": 6
+    }
+  ],
   "counts": {
-    "shops": 14,
+    "shops": 21,
     "brochures": 20,
-    "stores": 105,
-    "offers_canonical": 2224,
-    "offer_variants": 801
+    "stores": 131,
+    "offers_canonical": 3169,
+    "offers_primary_city": 2391,
+    "offer_variants": 1339
   },
   "files": {
     "sqlite_gz": {
       "filename": "varna_mobile.sqlite.gz",
-      "raw_bytes": 2232320,
-      "gzip_bytes": 491247,
-      "sha256": "a59e8bdd5f0c5bbe5e6ccdf96103c764383b9b8f99a94c9ea64b3ccb6bc4ac41"
+      "raw_bytes": 3293184,
+      "gzip_bytes": 707202,
+      "sha256": "9242797f46524f5e9412f90f997054948a794234e71ff1e70e9a190dc549e193"
     },
     "json_gz": {
       "filename": "varna_bundle.json.gz",
-      "raw_bytes": 381389,
-      "gzip_bytes": 96689,
-      "sha256": "b7155813c4d3e993f047df6125e0b9704d31ff1afa1f2b5b36bf1cbc1e5b6c61"
+      "raw_bytes": 412995,
+      "gzip_bytes": 104641,
+      "sha256": "519aeac4e4231edf0233ce9e202bd09a3daa78e1403455fbe1fa4c1535146322"
     }
   }
 }

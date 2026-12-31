@@ -170,6 +170,11 @@ def compute_transport_cost(
     }
 
 
+def build_waze_url(lat: float, lon: float) -> str:
+    """Build $0 Waze single-destination navigation URL."""
+    return f"https://waze.com/ul?ll={lat:.6f},{lon:.6f}&navigate=yes"
+
+
 def build_google_maps_url(
     start_lat: float,
     start_lon: float,
@@ -383,6 +388,10 @@ def optimize_basket_route(
         "stops_count": len(ordered),
         "items_count": len(basket_offers),
         "total_distance_km": total_km,
+        "distance_basis": "estimated_haversine_1_28",
+        "distance_uncertainty_pct": 20,
+        "distance_label": "Оценка по въздух × 1.28 (±20%)",
+        "trip_cost_range_eur": [round(trip_cost_eur * 0.8, 2), round(trip_cost_eur * 1.2, 2)],
         "return_leg_km": return_km,
         "est_minutes": transport["est_minutes"],
         "regular_total_eur": regular_total,
@@ -394,6 +403,7 @@ def optimize_basket_route(
         "net_savings_bgn": round(net_savings * EUR_TO_BGN, 2),
         "savings_pct": savings_pct,
         "google_maps_url": build_google_maps_url(user_lat, user_lon, ordered, mode=eff_mode),
+        "waze_next_stop_url": build_waze_url(ordered[0]["lat"], ordered[0]["lon"]) if ordered else "",
         "stops": ordered,
         "tradeoffs": tradeoffs,
         "recommended_pruned_route": recommended_pruned_route,

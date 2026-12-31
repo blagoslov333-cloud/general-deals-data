@@ -1,0 +1,53 @@
+{
+  "checked_at": "2026-12-31T07:39:56+02:00",
+  "bundle_version": "2026.12.31.0733",
+  "status": "ok",
+  "safety_floor_passed": true,
+  "counts": {
+    "shops": 21,
+    "brochures": 20,
+    "stores": 131,
+    "offers_canonical": 3169,
+    "offers_primary_city": 2391,
+    "offer_variants": 1339
+  },
+  "cities": [
+    {
+      "id": "varna",
+      "name": "Варна",
+      "offers": 2391,
+      "stores": 105
+    },
+    {
+      "id": "sofia",
+      "name": "София",
+      "offers": 304,
+      "stores": 12
+    },
+    {
+      "id": "plovdiv",
+      "name": "Пловдив",
+      "offers": 257,
+      "stores": 8
+    },
+    {
+      "id": "burgas",
+      "name": "Бургас",
+      "offers": 217,
+      "stores": 6
+    }
+  ],
+  "route_counts": {
+    "kolkostruva.bg (KZP Open Data)": 3455,
+    "kaufland.bg (Direct HTML)": 646,
+    "lidl.bg (Schwarz API + 66p PDF)": 50,
+    "tmarketonline.bg (Direct HTML)": 48,
+    "technopolis.bg (SSR JSON)": 60,
+    "praktiker.bg (SSR JSON)": 96,
+    "technomarket.bg (От брошурата)": 24,
+    "zora.bg (Национална брошура)": 12,
+    "dm-drogeriemarkt.bg (JSON API)": 50
+  },
+  "broken_routes": [],
+  "degraded_routes": []
+}

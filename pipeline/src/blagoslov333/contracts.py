@@ -21,6 +21,11 @@ CAPABILITIES: tuple[str, ...] = (
     "marginal_stop_pruner",
     "offline_fts5",
     "google_maps_dir",
+    "waze_nav",
+    "real_road_osrm",
+    "multi_city_data",
+    "stale_detection",
+    "broken_scrape_alarm",
     "user_pdf_pypdf",
     "play_store_ready_schema",
 )
