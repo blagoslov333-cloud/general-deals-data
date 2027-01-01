@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-12-31T15:24:23+02:00",
+  "checked_at": "2027-01-01T15:53:52+02:00",
   "status": "degraded",
   "safety_floor_passed": true,
   "counts": {
-    "shops": 18,
+    "shops": 17,
     "brochures": 20,
     "stores": 131,
-    "offers_canonical": 3048,
-    "offers_primary_city": 2270,
-    "offer_variants": 1288
+    "offers_canonical": 2842,
+    "offers_primary_city": 2087,
+    "offer_variants": 909
   },
   "route_counts": {
-    "kolkostruva.bg (KZP Open Data)": 3455,
-    "kaufland.bg (Direct HTML)": 706,
+    "kolkostruva.bg (KZP Open Data)": 2956,
+    "kaufland.bg (Direct HTML)": 702,
     "lidl.bg (Schwarz API + 66p PDF)": 52,
     "tmarketonline.bg (Direct HTML)": 0,
     "technopolis.bg (SSR JSON)": 0,
@@ -25,53 +25,53 @@
     {
       "route": "praktiker.bg (SSR JSON)",
       "current": 0,
-      "previous": 96,
+      "previous": 0,
       "reason": "returned_zero"
     },
     {
       "route": "technopolis.bg (SSR JSON)",
       "current": 0,
-      "previous": 60,
+      "previous": 0,
       "reason": "returned_zero"
     },
     {
       "route": "tmarketonline.bg (Direct HTML)",
       "current": 0,
-      "previous": 48,
+      "previous": 0,
       "reason": "returned_zero"
     },
     {
       "route": "zora.bg (Национална брошура)",
       "current": 0,
-      "previous": 12,
+      "previous": 0,
       "reason": "returned_zero"
     }
   ],
   "degraded_routes": [],
-  "bundle_version": "2026.12.31.1524",
+  "bundle_version": "2027.01.01.1553",
   "cities": [
     {
       "id": "varna",
       "name": "Варна",
-      "offers": 2270,
+      "offers": 2087,
       "stores": 105
     },
     {
       "id": "sofia",
       "name": "София",
-      "offers": 304,
+      "offers": 302,
       "stores": 12
     },
     {
       "id": "plovdiv",
       "name": "Пловдив",
-      "offers": 257,
+      "offers": 247,
       "stores": 8
     },
     {
       "id": "burgas",
       "name": "Бургас",
-      "offers": 217,
+      "offers": 206,
       "stores": 6
     }
   ]

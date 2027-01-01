@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "bundle_version": "2026.12.31.1524",
-  "generated_at": "2026-12-31T15:24:23+02:00",
+  "bundle_version": "2027.01.01.1553",
+  "generated_at": "2027-01-01T15:53:52+02:00",
   "city": "Варна",
   "extra_spend_usd": 0.0,
   "capabilities": [
@@ -126,48 +126,48 @@
     {
       "id": "varna",
       "name": "Варна",
-      "offers": 2270,
+      "offers": 2087,
       "stores": 105
     },
     {
       "id": "sofia",
       "name": "София",
-      "offers": 304,
+      "offers": 302,
       "stores": 12
     },
     {
       "id": "plovdiv",
       "name": "Пловдив",
-      "offers": 257,
+      "offers": 247,
       "stores": 8
     },
     {
       "id": "burgas",
       "name": "Бургас",
-      "offers": 217,
+      "offers": 206,
       "stores": 6
     }
   ],
   "counts": {
-    "shops": 18,
+    "shops": 17,
     "brochures": 20,
     "stores": 131,
-    "offers_canonical": 3048,
-    "offers_primary_city": 2270,
-    "offer_variants": 1288
+    "offers_canonical": 2842,
+    "offers_primary_city": 2087,
+    "offer_variants": 909
   },
   "files": {
     "sqlite_gz": {
       "filename": "varna_mobile.sqlite.gz",
-      "raw_bytes": 3158016,
-      "gzip_bytes": 648082,
-      "sha256": "bc2cea0e1f6849c1c7b8099468669e9bf255382616df5ff56d89877d01376fc6"
+      "raw_bytes": 2842624,
+      "gzip_bytes": 581678,
+      "sha256": "bbce356a36e40f7fe0bdb04a142709d0a1e4d373942de3b76c812063125c2e9f"
     },
     "json_gz": {
       "filename": "varna_bundle.json.gz",
-      "raw_bytes": 388919,
-      "gzip_bytes": 98902,
-      "sha256": "04fb82bb332d2b9d86522b7a185ad76a7702fc63e8bced0789992eb1e9e9e6e1"
+      "raw_bytes": 355652,
+      "gzip_bytes": 90659,
+      "sha256": "78d16eea7ed9930fbffc6d6efa724df724dae4797fd2fa5cef343e6018a04594"
     }
   }
 }
