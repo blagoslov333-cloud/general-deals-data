@@ -1,17 +1,17 @@
 {
-  "checked_at": "2027-01-01T15:53:52+02:00",
+  "checked_at": "2027-01-02T14:34:11+02:00",
   "status": "degraded",
   "safety_floor_passed": true,
   "counts": {
-    "shops": 17,
+    "shops": 18,
     "brochures": 20,
     "stores": 131,
-    "offers_canonical": 2842,
-    "offers_primary_city": 2087,
-    "offer_variants": 909
+    "offers_canonical": 2749,
+    "offers_primary_city": 2001,
+    "offer_variants": 1117
   },
   "route_counts": {
-    "kolkostruva.bg (KZP Open Data)": 2956,
+    "kolkostruva.bg (KZP Open Data)": 3037,
     "kaufland.bg (Direct HTML)": 702,
     "lidl.bg (Schwarz API + 66p PDF)": 52,
     "tmarketonline.bg (Direct HTML)": 0,
@@ -48,30 +48,30 @@
     }
   ],
   "degraded_routes": [],
-  "bundle_version": "2027.01.01.1553",
+  "bundle_version": "2027.01.02.1434",
   "cities": [
     {
       "id": "varna",
       "name": "Варна",
-      "offers": 2087,
+      "offers": 2001,
       "stores": 105
     },
     {
       "id": "sofia",
       "name": "София",
-      "offers": 302,
+      "offers": 295,
       "stores": 12
     },
     {
       "id": "plovdiv",
       "name": "Пловдив",
-      "offers": 247,
+      "offers": 239,
       "stores": 8
     },
     {
       "id": "burgas",
       "name": "Бургас",
-      "offers": 206,
+      "offers": 214,
       "stores": 6
     }
   ]
